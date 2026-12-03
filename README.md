@@ -62,6 +62,7 @@ Start here if vaults are new to you. These explain the share and asset model bef
 - [ERC-4626: Tokenized Vaults (L2IV Research)](https://l2ivresearch.substack.com/p/erc-4626-tokenized-vaults) - An overview covering deposit and withdraw mechanics, share conversion, fee handling, EIP-2612 permits, and security lessons drawn from the Rari and Cream incidents. (intermediate)
 - [The Complete Guide to DeFi Vaults in 2026](https://defiprime.com/defi-vaults-guide) - A conceptual primer tracing vaults from Yearn's 2020 aggregators to the 2026 curator model, explaining how deposits mint proportional shares and how curators enforce risk limits with timelocks and guardians. (beginner)
 - [The State of Onchain Vaults: TVL, Chains, and Trends in 2026](https://lagoon.finance/blog/state-of-onchain-vaults-2026) - A March 2026 market snapshot from vault infrastructure provider Lagoon sizing vault TVL by standard, asset class, and chain, and explaining what problems ERC-4626 and ERC-7540 solved for integrators and institutions. (beginner)
+- [How to evaluate a DeFi vault before depositing (DeFi Vaults Guide)](https://defivaultsguide.com/blog/how-to-evaluate-a-defi-vault-before-depositing/) - A checklist that walks through one vault's contract and asset, where the capital sits, who can change it and how fast, timelocks, fees, withdrawal limits and oracles, and why `maxWithdraw` can cap what a depositor can take out even when the share price rises. (beginner)
 
 ## Reference Implementations and Libraries
 
