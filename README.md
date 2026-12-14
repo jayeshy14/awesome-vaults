@@ -346,6 +346,7 @@ Counterparty vaults for perp DEXs, where depositors underwrite market making, li
 - [GMX V2 Providing Liquidity (GM and GLV)](https://docs.gmx.io/docs/providing-liquidity/) - GMX docs on single-market GM pools and multi-market auto-rebalancing GLV vaults, covering reserve factors, fully backed versus synthetic markets, and how trader PnL flows to LPs. (intermediate)
 - [Gains Network gToken Vaults](https://docs.gains.trade/liquidity-farming-pools/gtoken-vaults) - Docs for the ERC-4626 counterparty vaults behind gTrade, with the exchange-rate formula combining accumulated fees and trader PnL, an overcollateralization buffer, and epoch-based PnL snapshots. (intermediate)
 - [A Hyperliquid Vault of Vaults on Lagoon](https://tradingstrategy.ai/blog/hyperliquid-vault-of-vaults) - Walkthrough of a Lagoon-based vault on HyperEVM that allocates capital across ranked Hyperliquid trading vaults, covering the allocation strategy, PnL sharing, and redemption constraints. (intermediate)
+- [Hyperliquid HLP Vault: APR, Drawdowns, Lock-Up & Tracking](https://hydromancer.xyz/blog/hlp-vault) - Breaks down how Hyperliquid's HLP vault generates returns and absorbs losses across market making and liquidations, the 4-day lock-up mechanics, and how to read APR, PnL, and drawdowns directly from the API. (intermediate)
 
 ## Asynchronous and Multi-Strategy Architecture
 
